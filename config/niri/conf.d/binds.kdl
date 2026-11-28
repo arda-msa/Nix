@@ -11,6 +11,8 @@ binds {
     Mod+Alt+L { spawn-sh "noctalia msg session lock"; }
     Mod+Alt+P { spawn-sh "noctalia msg panel-toggle session"; }
 
+    Mod+Ctrl+Period hotkey-overlay-title="Noctalia Emoji Picker" { spawn-sh "noctalia msg panel-toggle launcher '/emo '"; }
+
     XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0"; }
     XF86AudioLowerVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-"; }
     XF86AudioMute        allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"; }
