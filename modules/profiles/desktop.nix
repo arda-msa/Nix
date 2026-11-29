@@ -7,7 +7,6 @@
       bluetooth
       firefox
       helium
-      hyprland
       localsend
       nautilus
       niri
@@ -26,7 +25,6 @@
       gallery-dl
       ghostty
       helix
-      hyprland
       kitty
       lazygit
       libreoffice

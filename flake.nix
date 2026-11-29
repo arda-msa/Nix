@@ -16,8 +16,6 @@
 
     import-tree.url = "github:vic/import-tree";
 
-    hyprland.url = "github:hyprwm/Hyprland";
-
     luciole.url = "github:noctalia-dev/luciole/cachix";
 
     zen-browser = {
