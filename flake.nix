@@ -18,7 +18,7 @@
     };
 
     # https://github.com/denful/import-tree
-    import-tree.url = "github:vic/import-tree";
+    import-tree.url = "github:denful/import-tree";
 
     # https://github.com/noctalia-dev/luciole
     luciole.url = "github:noctalia-dev/luciole/cachix";
