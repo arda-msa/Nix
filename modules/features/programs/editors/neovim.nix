@@ -1,3 +1,5 @@
+{ inputs, ... }:
+
 {
   flake.modules.nixos.neovim = {
     programs.neovim = {
@@ -6,38 +8,48 @@
     };
   };
 
-  flake.modules.homeManager.neovim = { config, pkgs, ... }: {
-    home.packages = with pkgs; [
-      gcc
-      tree-sitter
+  flake.modules.homeManager.neovim =
+    {
+      config,
+      lib,
+      pkgs,
+      ...
+    }:
+    let
+      neovim-nightly = inputs.neovim-nightly-overlay.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    in
+    {
+      home.packages = with pkgs; [
+        gcc
+        tree-sitter
 
-      # Lua
-      lua-language-server
-      stylua
+        # Lua
+        lua-language-server
+        stylua
 
-      # Nix
-      nixd
-      nixfmt
+        # Nix
+        nixd
+        nixfmt
 
-      # Python
-      python3
+        # Python
+        python3
 
-      (writeShellApplication {
-        name = "tvim";
-        text = ''
-          export NVIM_APPNAME=tvim
-          exec ${lib.getExe pkgs.neovim} "$@"
-        '';
-      })
-    ];
+        (writeShellApplication {
+          name = "tvim";
+          runtimeEnv.NVIM_APPNAME = "tvim";
+          text = ''
+            exec ${lib.getExe neovim-nightly} "$@"
+          '';
+        })
+      ];
 
-    programs.neovim = {
-      enable = true;
-      defaultEditor = true;
-      sideloadInitLua = true;
+      programs.neovim = {
+        enable = true;
+        defaultEditor = true;
+        sideloadInitLua = true;
+      };
+
+      xdg.configFile."nvim".source =
+        config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/Nix/config/nvim";
     };
-
-    xdg.configFile."nvim".source =
-      config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/Nix/config/nvim";
-  };
 }
