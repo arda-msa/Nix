@@ -14,6 +14,7 @@
       podman
       power
       storage
+      umbriel
     ];
   };
 
