@@ -20,6 +20,9 @@
     # https://github.com/denful/import-tree
     import-tree.url = "github:denful/import-tree";
 
+    # https://github.com/nix-community/neovim-nightly-overlay
+    neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
+
     # https://github.com/noctalia-dev/luciole
     luciole.url = "github:noctalia-dev/luciole/cachix";
 
