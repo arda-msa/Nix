@@ -15,9 +15,6 @@
       pkgs,
       ...
     }:
-    let
-      neovim-nightly = inputs.neovim-nightly-overlay.packages.${pkgs.stdenv.hostPlatform.system}.default;
-    in
     {
       home.packages = with pkgs; [
         gcc
@@ -38,7 +35,7 @@
           name = "tvim";
           runtimeEnv.NVIM_APPNAME = "tvim";
           text = ''
-            exec ${lib.getExe neovim-nightly} "$@"
+            exec ${lib.getExe pkgs.neovim} "$@"
           '';
         })
       ];
