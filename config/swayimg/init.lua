@@ -1,5 +1,6 @@
 swayimg.text.size = 16
 swayimg.viewer.default_scale = "fit"
+swayimg.imagelist.adjacent = true
 swayimg.slideshow.timeout = 5
 
 -- Start with the overlay hidden.
