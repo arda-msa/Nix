@@ -5,6 +5,7 @@
       glow
       leaf-markdown-viewer
       qalculate-gtk
+      trash-cli
       tree
       wl-clipboard
     ];
