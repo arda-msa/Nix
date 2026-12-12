@@ -60,74 +60,24 @@
         require("starship"):setup()
       '';
 
-      keymap = {
-        mgr.prepend_keymap = [
-          {
-            on = [
-              "g"
-              "i"
-            ];
-            run = "plugin lazygit";
-            desc = "Run lazygit";
-          }
-          {
-            on = [
-              "g"
-              "n"
-            ];
-            run = "cd ~/Notes";
-            desc = "Go to ~/Notes";
-          }
-          {
-            on = [
-              "g"
-              "o"
-            ];
-            run = "plugin open-git-remote";
-            desc = "Open git remote in browser";
-          }
-          {
-            on = [
-              "g"
-              "p"
-            ];
-            run = "cd ~/Projects";
-            desc = "Go to ~/Projects";
-          }
-          {
-            on = [
-              "g"
-              "r"
-            ];
-            run = ''shell -- ya emit cd "$(git rev-parse --show-toplevel)"'';
-            desc = "Go to git repo root";
-          }
-          {
-            on = [
-              "g"
-              "v"
-            ];
-            run = "cd ~/Videos";
-            desc = "Go to ~/Videos";
-          }
-          {
-            on = [
-              "g"
-              "w"
-            ];
-            run = "cd ~/Documents/Work";
-            desc = "Go to ~/Documents/Work";
-          }
-          {
-            on = [
-              "g"
-              "x"
-            ];
-            run = "cd ~/Nix";
-            desc = "Go to ~/Nix";
-          }
-        ];
-      };
+      keymap =
+        let
+          gitRoot = ''shell -- ya emit cd "$(git rev-parse --show-toplevel)"'';
+        in
+        {
+          /*nixfmt:disable*/
+          mgr.prepend_keymap = [
+            { on = [ "g" "i" ]; run = "plugin lazygit";         desc = "Run lazygit"; }
+            { on = [ "g" "n" ]; run = "cd ~/Notes";             desc = "Go to ~/Notes"; }
+            { on = [ "g" "o" ]; run = "plugin open-git-remote"; desc = "Open git remote in browser"; }
+            { on = [ "g" "p" ]; run = "cd ~/Projects";          desc = "Go to ~/Projects"; }
+            { on = [ "g" "r" ]; run = gitRoot;                  desc = "Go to git repo root"; }
+            { on = [ "g" "v" ]; run = "cd ~/Videos";            desc = "Go to ~/Videos"; }
+            { on = [ "g" "w" ]; run = "cd ~/Documents/Work";    desc = "Go to ~/Documents/Work"; }
+            { on = [ "g" "x" ]; run = "cd ~/Nix";               desc = "Go to ~/Nix"; }
+          ];
+          /*nixfmt:enable*/
+        };
     };
   };
 }
