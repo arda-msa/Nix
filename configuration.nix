@@ -12,6 +12,7 @@
       ./lazygit.nix
       ./neovim.nix
       ./nh.nix
+      ./packages.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
