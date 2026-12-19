@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ ... }:
 
 {
   imports = [
@@ -17,7 +17,7 @@
     ./users.nix
   ];
 
-  networking.hostName = "akdeniz"; # Define your hostname.
+  networking.hostName = "akdeniz";
 
   # https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion
   system.stateVersion = "26.11"; # Did you read the comment?
