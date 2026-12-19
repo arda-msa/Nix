@@ -14,6 +14,7 @@
     ./nh.nix
     ./nix.nix
     ./noctalia.nix
+    ./noctalia-greeter.nix
     ./packages.nix
     ./umbriel.nix
     ./users.nix
