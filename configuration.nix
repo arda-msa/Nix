@@ -5,6 +5,7 @@
     ./boot.nix
     ./firefox.nix
     ./fonts.nix
+    ./git.nix
     ./hardware-configuration.nix
     ./lazygit.nix
     ./locale.nix
@@ -27,8 +28,6 @@
     ];
     packages = with pkgs; [ ];
   };
-
-  programs.git.enable = true;
 
   # https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion
   system.stateVersion = "26.11"; # Did you read the comment?
