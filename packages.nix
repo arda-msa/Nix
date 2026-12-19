@@ -5,6 +5,7 @@
     btop
     fd
     fzf
+    kitty
     ripgrep
     yazi
   ];
