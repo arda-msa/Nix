@@ -7,6 +7,7 @@
 {
   imports =
     [ # Include the results of the hardware scan.
+      ./fonts.nix
       ./hardware-configuration.nix
       ./nh.nix
     ];
