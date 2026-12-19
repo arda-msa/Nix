@@ -10,14 +10,13 @@
     ./lazygit.nix
     ./locale.nix
     ./neovim.nix
+    ./networking.nix
     ./nh.nix
     ./nix.nix
     ./packages.nix
   ];
 
   networking.hostName = "akdeniz"; # Define your hostname.
-
-  networking.networkmanager.enable = true;
 
   users.users."arda" = {
     isNormalUser = true;
