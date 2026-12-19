@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./firefox.nix
     ./fonts.nix
     ./hardware-configuration.nix
     ./lazygit.nix
@@ -34,5 +35,4 @@
 
   # https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion
   system.stateVersion = "26.11"; # Did you read the comment?
-
 }
