@@ -18,6 +18,7 @@
     ./packages.nix
     ./umbriel.nix
     ./users.nix
+    ./zram.nix
   ];
 
   networking.hostName = "akdeniz";
