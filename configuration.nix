@@ -13,6 +13,7 @@
     ./networking.nix
     ./nh.nix
     ./nix.nix
+    ./noctalia.nix
     ./packages.nix
     ./umbriel.nix
     ./users.nix
