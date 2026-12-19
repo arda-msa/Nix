@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./boot.nix
     ./firefox.nix
     ./fonts.nix
     ./hardware-configuration.nix
@@ -12,10 +13,6 @@
     ./nix.nix
     ./packages.nix
   ];
-
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
-  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   networking.hostName = "akdeniz"; # Define your hostname.
 
