@@ -10,6 +10,7 @@
       ./fonts.nix
       ./hardware-configuration.nix
       ./lazygit.nix
+      ./neovim.nix
       ./nh.nix
     ];
 
