@@ -14,6 +14,7 @@
     ./nh.nix
     ./nix.nix
     ./packages.nix
+    ./umbriel.nix
     ./users.nix
   ];
 
