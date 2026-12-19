@@ -14,19 +14,10 @@
     ./nh.nix
     ./nix.nix
     ./packages.nix
+    ./users.nix
   ];
 
   networking.hostName = "akdeniz"; # Define your hostname.
-
-  users.users."arda" = {
-    isNormalUser = true;
-    description = "Arda";
-    extraGroups = [
-      "networkmanager"
-      "wheel"
-    ];
-    packages = with pkgs; [ ];
-  };
 
   # https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion
   system.stateVersion = "26.11"; # Did you read the comment?
