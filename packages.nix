@@ -5,6 +5,8 @@
     adwaita-icon-theme
     btop
     fd
+    ffmpeg
+    imagemagick
     kitty
     mpv
     qalculate-gtk
