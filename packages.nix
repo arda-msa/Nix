@@ -9,7 +9,6 @@
     qalculate-gtk
     ripgrep
     wl-clipboard
-    yazi
 
     (writeShellApplication {
       name = "ns";
