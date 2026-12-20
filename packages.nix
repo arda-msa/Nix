@@ -8,6 +8,7 @@
     ffmpeg
     imagemagick
     kitty
+    luciole
     mpv
     qalculate-gtk
     ripgrep
