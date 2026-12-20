@@ -10,6 +10,7 @@
     ./fzf.nix
     ./git.nix
     ./hardware-configuration.nix
+    ./helium.nix
     ./intel.nix
     ./lazygit.nix
     ./locale.nix
