@@ -6,6 +6,7 @@
     ./boot.nix
     ./firefox.nix
     ./fonts.nix
+    ./fzf.nix
     ./git.nix
     ./hardware-configuration.nix
     ./intel.nix
