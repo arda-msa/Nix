@@ -24,6 +24,7 @@
     ./packages.nix
     ./power.nix
     ./starship.nix
+    ./storage.nix
     ./umbriel.nix
     ./users.nix
     ./yazi.nix
