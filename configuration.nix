@@ -13,6 +13,7 @@
     ./intel.nix
     ./lazygit.nix
     ./locale.nix
+    ./localsend.nix
     ./neovim.nix
     ./networking.nix
     ./nh.nix
