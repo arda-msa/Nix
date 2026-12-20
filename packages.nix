@@ -6,7 +6,9 @@
     btop
     fd
     kitty
+    qalculate-gtk
     ripgrep
+    wl-clipboard
     yazi
 
     (writeShellApplication {
