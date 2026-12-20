@@ -6,9 +6,11 @@
     btop
     fd
     kitty
+    mpv
     qalculate-gtk
     ripgrep
     wl-clipboard
+    yt-dlp
 
     (writeShellApplication {
       name = "ns";
