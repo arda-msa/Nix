@@ -17,6 +17,7 @@
     ./noctalia.nix
     ./noctalia-greeter.nix
     ./packages.nix
+    ./power.nix
     ./umbriel.nix
     ./users.nix
     ./zram.nix
