@@ -7,6 +7,7 @@
     ./fonts.nix
     ./git.nix
     ./hardware-configuration.nix
+    ./intel.nix
     ./lazygit.nix
     ./locale.nix
     ./neovim.nix
