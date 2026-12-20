@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./bluetooth.nix
     ./boot.nix
     ./firefox.nix
     ./fonts.nix
