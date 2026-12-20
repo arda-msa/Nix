@@ -22,6 +22,7 @@
     ./starship.nix
     ./umbriel.nix
     ./users.nix
+    ./zoxide.nix
     ./zram.nix
   ];
 
