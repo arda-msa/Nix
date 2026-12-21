@@ -4,14 +4,19 @@
   environment.systemPackages = with pkgs; [
     adwaita-icon-theme
     btop
+    eza
     fd
     ffmpeg
     imagemagick
+    jq
     kitty
+    leaf-markdown-viewer
     luciole
     mpv
     qalculate-gtk
     ripgrep
+    trash-cli
+    tree
     wl-clipboard
     yt-dlp
 
