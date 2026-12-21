@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./audio.nix
     ./bat.nix
     ./bluetooth.nix
     ./boot.nix
