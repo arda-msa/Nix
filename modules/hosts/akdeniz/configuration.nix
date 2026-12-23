@@ -30,6 +30,7 @@
       noctalia-greeter
       packages
       power
+      spicetify
       starship
       storage
       umbriel
