@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.bat = { pkgs, ... }: {
+  flake.modules.homeManager.bat = { pkgs, ... }: {
     programs.bat = {
       enable = true;
 

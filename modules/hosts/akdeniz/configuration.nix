@@ -11,7 +11,6 @@
     imports = with config.flake.modules.nixos; [
       audio
       bash
-      bat
       bluetooth
       boot
       firefox
@@ -56,6 +55,7 @@
 
   flake.modules.homeManager.akdeniz = {
     imports = with config.flake.modules.homeManager; [
+      bat
       lazygit
       starship
       yazi
