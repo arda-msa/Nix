@@ -33,7 +33,6 @@
       packages
       power
       spicetify
-      starship
       storage
       umbriel
       zoxide
@@ -59,6 +58,7 @@
 
   flake.modules.homeManager.akdeniz = {
     imports = with config.flake.modules.homeManager; [
+      starship
       yazi
     ];
 
