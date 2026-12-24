@@ -10,6 +10,7 @@
   flake.modules.nixos.akdeniz = {
     imports = with config.flake.modules.nixos; [
       audio
+      bash
       bat
       bluetooth
       boot
