@@ -234,6 +234,9 @@ numlock_toggle = true
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
+# qalculate-gtk
+"XF86Calculator" = { action = "spawn qalculate-gtk"}
+
 # Focus and movement
 "Mod+Left" = "window-focus-left"
 "Mod+Down" = "window-focus-down"
