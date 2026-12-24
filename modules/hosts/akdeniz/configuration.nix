@@ -18,6 +18,7 @@
       fzf
       git
       helium
+      homeManager
       intel
       lazygit
       locale
@@ -50,7 +51,15 @@
       ];
     };
 
+    home-manager.users.arda = config.flake.modules.homeManager.akdeniz;
+
     # https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion
     system.stateVersion = "26.11"; # Did you read the comment?
+  };
+
+  flake.modules.homeManager.akdeniz = {
+    imports = with config.flake.modules.homeManager; [ ];
+
+    home.stateVersion = "27.05";
   };
 }
