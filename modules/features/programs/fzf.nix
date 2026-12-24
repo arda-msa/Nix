@@ -1,8 +1,5 @@
 {
-  flake.modules.nixos.fzf = {
-    programs.fzf = {
-      keybindings = true;
-      fuzzyCompletion = true;
-    };
+  flake.modules.homeManager.fzf = {
+    programs.fzf.enable = true;
   };
 }

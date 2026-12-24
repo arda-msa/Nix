@@ -15,7 +15,6 @@
       boot
       firefox
       fonts
-      fzf
       git
       helium
       homeManager
@@ -56,6 +55,7 @@
   flake.modules.homeManager.akdeniz = {
     imports = with config.flake.modules.homeManager; [
       bat
+      fzf
       lazygit
       starship
       yazi
