@@ -36,7 +36,6 @@
       starship
       storage
       umbriel
-      yazi
       zoxide
       zram
     ];
@@ -59,7 +58,9 @@
   };
 
   flake.modules.homeManager.akdeniz = {
-    imports = with config.flake.modules.homeManager; [ ];
+    imports = with config.flake.modules.homeManager; [
+      yazi
+    ];
 
     home.stateVersion = "27.05";
   };

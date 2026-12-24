@@ -1,11 +1,47 @@
 {
-  flake.modules.nixos.yazi = { pkgs, ... }: {
-    environment.systemPackages = with pkgs; [
+  flake.modules.homeManager.yazi = { pkgs, ... }: {
+    home.packages = with pkgs; [
       exiftool
     ];
 
     programs.yazi = {
       enable = true;
+
+      settings = {
+        mgr = {
+          sort_by = "natural";
+          sort_sensitive = false;
+          sort_dir_first = true;
+          linemode = "none";
+          show_hidden = false;
+          show_symlink = true;
+        };
+
+        preview = {
+          wrap = "no";
+        };
+      };
+
+      # theme =
+      #   let
+      #     separators = {
+      #       open = "▐";
+      #       close = "▌";
+      #     };
+      #   in
+      #   {
+      #     status = {
+      #       sep_left = separators;
+      #       sep_right = separators;
+      #     };
+      #     tabs = {
+      #       sep_outer = separators;
+      #       sep_inner = separators;
+      #     };
+      #     indicator = {
+      #       padding = separators;
+      #     };
+      #   };
 
       plugins = {
         full-border = pkgs.yaziPlugins.full-border;
@@ -19,7 +55,7 @@
         starship = pkgs.yaziPlugins.starship;
       };
 
-      initLua = pkgs.writeText "yazi-init.lua" ''
+      initLua = ''
         require("full-border"):setup()
         require("starship"):setup()
 
@@ -33,45 +69,11 @@
         end, 3300, Status.LEFT)
       '';
 
-      settings = {
-        yazi = {
-          mgr = {
-            sort_by = "natural";
-            sort_sensitive = false;
-            sort_dir_first = true;
-            linemode = "none";
-            show_hidden = false;
-            show_symlink = true;
-          };
-          preview.wrap = "no";
-        };
-
-        # theme =
-        #   let
-        #     separators = {
-        #       open = "▐";
-        #       close = "▌";
-        #     };
-        #   in
-        #   {
-        #     status = {
-        #       sep_left = separators;
-        #       sep_right = separators;
-        #     };
-        #     tabs = {
-        #       sep_outer = separators;
-        #       sep_inner = separators;
-        #     };
-        #     indicator = {
-        #       padding = separators;
-        #     };
-        #   };
-
-        keymap =
-          let
-            gitRoot = ''shell -- ya emit cd "$(git rev-parse --show-toplevel)"'';
-          in
-          {
+      keymap =
+        let
+          gitRoot = ''shell -- ya emit cd "$(git rev-parse --show-toplevel)"'';
+        in
+        {
           /*nixfmt:disable*/
           mgr.prepend_keymap = [
             { on = [ "g" "i" ]; run = "plugin lazygit";         desc = "Run lazygit"; }
@@ -84,8 +86,8 @@
             { on = [ "g" "x" ]; run = "cd ~/Nix";               desc = "Go to ~/Nix"; }
           ];
           /*nixfmt:enable*/
-          };
-      };
+        };
+
     };
   };
 }
