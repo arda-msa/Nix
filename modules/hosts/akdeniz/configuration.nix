@@ -21,7 +21,6 @@
       helium
       homeManager
       intel
-      lazygit
       locale
       localsend
       neovim
@@ -58,6 +57,7 @@
 
   flake.modules.homeManager.akdeniz = {
     imports = with config.flake.modules.homeManager; [
+      lazygit
       starship
       yazi
     ];

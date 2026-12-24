@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.lazygit = {
+  flake.modules.homeManager.lazygit = {
     programs.lazygit = {
       enable = true;
 
