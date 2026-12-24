@@ -34,7 +34,6 @@
       spicetify
       storage
       umbriel
-      zoxide
       zram
     ];
 
@@ -60,6 +59,7 @@
       lazygit
       starship
       yazi
+      zoxide
     ];
 
     home.stateVersion = "27.05";
