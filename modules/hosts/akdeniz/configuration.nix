@@ -58,6 +58,7 @@
       btop
       eza
       fzf
+      gallery-dl
       lazygit
       mpv
       starship
