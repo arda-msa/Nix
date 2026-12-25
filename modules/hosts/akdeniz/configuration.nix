@@ -55,6 +55,7 @@
   flake.modules.homeManager.akdeniz = {
     imports = with config.flake.modules.homeManager; [
       bat
+      btop
       fzf
       lazygit
       mpv
