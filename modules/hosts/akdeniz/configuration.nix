@@ -56,6 +56,7 @@
     imports = with config.flake.modules.homeManager; [
       bat
       btop
+      eza
       fzf
       lazygit
       mpv
