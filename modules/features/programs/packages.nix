@@ -12,6 +12,7 @@
       leaf-markdown-viewer
       luciole
       qalculate-gtk
+      qbittorrent
       ripgrep
       trash-cli
       tree
