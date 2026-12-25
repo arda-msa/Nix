@@ -57,6 +57,7 @@
       bat
       fzf
       lazygit
+      mpv
       starship
       yazi
       zoxide

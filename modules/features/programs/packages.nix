@@ -11,7 +11,6 @@
       kitty
       leaf-markdown-viewer
       luciole
-      mpv
       qalculate-gtk
       ripgrep
       trash-cli
