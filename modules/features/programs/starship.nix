@@ -19,7 +19,8 @@
         shell = {
           disabled = false;
           format = "[$indicator]($style)";
-          bash_indicator = "";
+          bash_indicator = "bash ";
+          fish_indicator = "";
         };
 
         shlvl = {
