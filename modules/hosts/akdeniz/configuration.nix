@@ -10,11 +10,9 @@
   flake.modules.nixos.akdeniz = {
     imports = with config.flake.modules.nixos; [
       audio
-      bash
       bluetooth
       boot
       firefox
-      fish
       fonts
       git
       helium
@@ -30,6 +28,7 @@
       noctalia-greeter
       packages
       power
+      shell
       spicetify
       storage
       umbriel

@@ -1,11 +1,6 @@
-{ config, ... }:
-
 {
-  flake.modules.nixos.fish = { pkgs, ... }: {
-    home-manager.sharedModules = [ config.flake.modules.homeManager.fish ];
-
+  flake.modules.nixos.fish = {
     programs.fish.enable = true;
-    users.defaultUserShell = pkgs.fish;
   };
 
   flake.modules.homeManager.fish = { pkgs, ... }: {
