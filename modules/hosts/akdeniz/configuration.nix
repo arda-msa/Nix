@@ -14,6 +14,7 @@
       bluetooth
       boot
       firefox
+      fish
       fonts
       git
       helium
