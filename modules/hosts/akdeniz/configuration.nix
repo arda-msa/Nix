@@ -62,6 +62,7 @@
       lazygit
       mpv
       nix-search-tv
+      nix-your-shell
       starship
       television
       yazi
