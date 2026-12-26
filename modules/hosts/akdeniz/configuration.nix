@@ -62,6 +62,7 @@
       lazygit
       mpv
       starship
+      television
       yazi
       zoxide
     ];
