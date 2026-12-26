@@ -61,6 +61,7 @@
       gallery-dl
       lazygit
       mpv
+      nix-search-tv
       starship
       television
       yazi
