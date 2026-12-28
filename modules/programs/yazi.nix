@@ -22,26 +22,21 @@
         };
       };
 
-      # theme =
-      #   let
-      #     separators = {
-      #       open = "▐";
-      #       close = "▌";
-      #     };
-      #   in
-      #   {
-      #     status = {
-      #       sep_left = separators;
-      #       sep_right = separators;
-      #     };
-      #     tabs = {
-      #       sep_outer = separators;
-      #       sep_inner = separators;
-      #     };
-      #     indicator = {
-      #       padding = separators;
-      #     };
-      #   };
+      flavors = {
+        tokyo-night = pkgs.fetchFromGitHub {
+          owner = "BennyOe";
+          repo = "tokyo-night.yazi";
+          rev = "8e6296f14daff24151c736ebd0b9b6cd89b02b03";
+          hash = "sha256-LArhRteD7OQRBguV1n13gb5jkl90sOxShkDzgEf3PA0=";
+        };
+      };
+
+      theme = {
+        flavor = {
+          dark = "tokyo-night";
+          light = "tokyo-night";
+        };
+      };
 
       plugins = {
         full-border = pkgs.yaziPlugins.full-border;
@@ -87,7 +82,6 @@
           ];
           /*nixfmt:enable*/
         };
-
     };
   };
 }
