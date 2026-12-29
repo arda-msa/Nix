@@ -6,7 +6,6 @@
       ffmpeg
       imagemagick
       jq
-      kitty
       leaf-markdown-viewer
       luciole
       qalculate-gtk

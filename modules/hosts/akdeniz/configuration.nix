@@ -59,6 +59,7 @@
       eza
       fzf
       gallery-dl
+      kitty
       lazygit
       mpv
       nix-search-tv
