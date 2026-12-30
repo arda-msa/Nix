@@ -10,8 +10,7 @@
       functions.fish_greeting = "";
 
       interactiveShellInit = ''
-        # Theme: Tokyo Night (Night) by Folke
-        source ${pkgs.vimPlugins.tokyonight-nvim}/extras/fish/tokyonight_night.fish
+        fish_config theme choose tokyonight_night
       '';
 
       plugins = [
@@ -25,5 +24,8 @@
         }
       ];
     };
+
+    xdg.configFile."fish/themes/tokyonight_night.theme".source =
+      "${pkgs.vimPlugins.tokyonight-nvim}/extras/fish_themes/tokyonight_night.theme";
   };
 }
