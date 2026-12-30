@@ -56,6 +56,7 @@
     imports = with config.flake.modules.homeManager; [
       bat
       btop
+      delta
       eza
       fzf
       gallery-dl
