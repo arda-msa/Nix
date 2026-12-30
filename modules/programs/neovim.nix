@@ -10,7 +10,7 @@
     };
   };
 
-  flake.modules.homeManager.neovim = { pkgs, ... }: {
+  flake.modules.homeManager.neovim = { config, pkgs, ... }: {
     home.packages = with pkgs; [
       gcc
       tree-sitter
@@ -29,5 +29,8 @@
       defaultEditor = true;
       sideloadInitLua = true;
     };
+
+    xdg.configFile."nvim".source =
+      config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/Nix/config/nvim";
   };
 }
