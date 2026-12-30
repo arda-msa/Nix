@@ -9,6 +9,11 @@
 
       functions.fish_greeting = "";
 
+      interactiveShellInit = ''
+        # Theme: Tokyo Night (Night) by Folke
+        source ${pkgs.vimPlugins.tokyonight-nvim}/extras/fish/tokyonight_night.fish
+      '';
+
       plugins = [
         {
           name = "autopair";
