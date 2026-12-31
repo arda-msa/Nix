@@ -7,7 +7,7 @@
       options = {
         line-numbers = true;
         navigate = true;
-        side-by-side = true;
+        side-by-side = false;
         syntax-theme = "tokyonight_night"; # Theme file is added in bat.nix
       };
     };
