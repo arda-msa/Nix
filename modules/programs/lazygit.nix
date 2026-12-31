@@ -4,6 +4,11 @@
       enable = true;
 
       settings = {
+        git.diffRenderers = [
+          { command = "delta --{{colorScheme}} --paging=never"; }
+          { command = "delta --{{colorScheme}} --paging=never --side-by-side"; }
+        ];
+
         gui = {
           nerdFontsVersion = "3";
           showFileIcons = true;
