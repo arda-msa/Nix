@@ -68,6 +68,7 @@
       starship
       television
       yazi
+      zathura
       zoxide
     ];
 
