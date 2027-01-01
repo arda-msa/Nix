@@ -67,6 +67,7 @@
       nix-your-shell
       starship
       television
+      xdg
       yazi
       zathura
       zoxide
