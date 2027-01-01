@@ -65,6 +65,7 @@
       mpv
       nix-search-tv
       nix-your-shell
+      obsidian
       starship
       television
       xdg
