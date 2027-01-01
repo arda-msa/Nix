@@ -67,6 +67,7 @@
       nix-your-shell
       obsidian
       starship
+      swayimg
       television
       xdg
       yazi
