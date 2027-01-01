@@ -1,5 +1,8 @@
 {
   flake.modules.homeManager.obsidian = {
-    programs.obsidian.enable = true;
+    programs.obsidian = {
+      enable = true;
+      vaults.notes.target = "Notes";
+    };
   };
 }
