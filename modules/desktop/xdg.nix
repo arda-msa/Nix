@@ -10,6 +10,7 @@
       extraConfig = {
         MISC = "${config.home.homeDirectory}/Misc";
         NOTES = "${config.home.homeDirectory}/Notes";
+        WORK = "${config.home.homeDirectory}/Work";
       };
     };
   };
