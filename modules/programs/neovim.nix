@@ -22,6 +22,9 @@
       # Nix
       nixd
       nixfmt
+
+      # Python
+      python3
     ];
 
     programs.neovim = {
