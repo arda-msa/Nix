@@ -11,26 +11,15 @@
   };
 
   flake.modules.homeManager.neovim = { config, pkgs, ... }: {
-    home.packages = with pkgs; [
-      gcc
-      tree-sitter
-
-      # Lua
-      lua-language-server
-      stylua
-
-      # Nix
-      nixd
-      nixfmt
-
-      # Python
-      python3
-    ];
-
     programs.neovim = {
       enable = true;
       defaultEditor = true;
       sideloadInitLua = true;
+
+      extraPackages = with pkgs; [
+        gcc
+        tree-sitter
+      ];
     };
 
     xdg.configFile."nvim".source =

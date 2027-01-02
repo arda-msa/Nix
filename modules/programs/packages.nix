@@ -16,6 +16,13 @@
       tree
       wl-clipboard
       yt-dlp
+
+      # Languages
+      nixd
+      nixfmt
+      lua-language-server
+      stylua
+      python3
     ];
   };
 }
