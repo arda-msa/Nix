@@ -26,6 +26,19 @@
           }
         ];
 
+        plugin.prepend_fetchers = [
+          {
+            url = "*";
+            run = "git";
+            group = "git";
+          }
+          {
+            url = "*/";
+            run = "git";
+            group = "git";
+          }
+        ];
+
         preview = {
           wrap = "no";
         };
@@ -51,6 +64,13 @@
         full-border = {
           package = pkgs.yaziPlugins.full-border;
           setup = true;
+        };
+        git = {
+          package = pkgs.yaziPlugins.git;
+          setup = true;
+          settings = {
+            order = 1500;
+          };
         };
         lazygit = pkgs.yaziPlugins.lazygit;
         open-git-remote = pkgs.fetchFromGitHub {
