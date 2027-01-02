@@ -56,6 +56,7 @@
         gallery-dl
         kitty
         lazygit
+        libreoffice
         mpv
         nix-search-tv
         nix-your-shell
