@@ -48,7 +48,10 @@
       };
 
       plugins = {
-        full-border = pkgs.yaziPlugins.full-border;
+        full-border = {
+          package = pkgs.yaziPlugins.full-border;
+          setup = true;
+        };
         lazygit = pkgs.yaziPlugins.lazygit;
         open-git-remote = pkgs.fetchFromGitHub {
           owner = "larry-oates";
@@ -56,13 +59,13 @@
           rev = "72158d607c01b63bc4eb5ac6fc0dc0691b41ce8c";
           hash = "sha256-DGiGn5NveIGU0BikQ9U3vPL2R/qo1VA9ZfElOwl6qPk=";
         };
-        starship = pkgs.yaziPlugins.starship;
+        starship = {
+          package = pkgs.yaziPlugins.starship;
+          setup = true;
+        };
       };
 
       initLua = ''
-        require("full-border"):setup()
-        require("starship"):setup()
-
         Status:children_add(function(self)
           local h = self._current.hovered
           if h and h.link_to then
