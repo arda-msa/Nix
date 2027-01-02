@@ -12,6 +12,7 @@
       qbittorrent
       ripgrep
       trash-cli
+      tsukimi
       tree
       wl-clipboard
       yt-dlp
