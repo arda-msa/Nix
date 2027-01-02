@@ -17,6 +17,15 @@
           show_symlink = true;
         };
 
+        opener.open = [
+          {
+            run = "xdg-open %s1";
+            orphan = true;
+            desc = "Open";
+            for = "linux";
+          }
+        ];
+
         preview = {
           wrap = "no";
         };
