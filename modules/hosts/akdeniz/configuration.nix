@@ -46,35 +46,33 @@
       ];
     };
 
-    home-manager.users.arda = config.flake.modules.homeManager.akdeniz;
+    home-manager.users.arda = {
+      imports = with config.flake.modules.homeManager; [
+        bat
+        btop
+        delta
+        eza
+        fzf
+        gallery-dl
+        kitty
+        lazygit
+        mpv
+        nix-search-tv
+        nix-your-shell
+        obsidian
+        starship
+        swayimg
+        television
+        xdg
+        yazi
+        zathura
+        zoxide
+      ];
+
+      home.stateVersion = "27.05";
+    };
 
     # https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion
     system.stateVersion = "26.11"; # Did you read the comment?
-  };
-
-  flake.modules.homeManager.akdeniz = {
-    imports = with config.flake.modules.homeManager; [
-      bat
-      btop
-      delta
-      eza
-      fzf
-      gallery-dl
-      kitty
-      lazygit
-      mpv
-      nix-search-tv
-      nix-your-shell
-      obsidian
-      starship
-      swayimg
-      television
-      xdg
-      yazi
-      zathura
-      zoxide
-    ];
-
-    home.stateVersion = "27.05";
   };
 }
